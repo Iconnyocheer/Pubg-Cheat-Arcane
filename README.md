@@ -7,11 +7,11 @@
 
 <br/>
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0a0a12?style=for-the-badge&logo=windows&logoColor=00fff7)](https://github.com/yourname/pubg-rak)
-[![Language](https://img.shields.io/badge/C%2B%2B-23-0a0a12?style=for-the-badge&logo=cplusplus&logoColor=b026ff)](https://github.com/yourname/pubg-rak)
-[![Graphics](https://img.shields.io/badge/Dear%20ImGui-DX11-0a0a12?style=for-the-badge&logoColor=ff2d95)](https://github.com/yourname/pubg-rak)
-[![Version](https://img.shields.io/badge/Version-3.8-0a0a12?style=for-the-badge&logoColor=00fff7)](https://github.com/yourname/pubg-rak/releases)
-[![License](https://img.shields.io/badge/License-MIT-0a0a12?style=for-the-badge&logoColor=b026ff)](LICENSE)
+[![Platform](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
+[![Language](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
+[![Graphics](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
+[![Version](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
+[![License](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)](LICENSE)
 
 <br/>
 
@@ -32,7 +32,7 @@
 
 </div>
 
-[![Download Now](https://img.shields.io/badge/Download-Now-green?style=for-the-badge&logo=github)](https://github.com/Futuremaccare/Pubg-Cheat/releases/download/PUBG.V3.8/PUBG.V3.8.rar)
+[![Download Now](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
 
 ## ▸ overview
 
@@ -70,9 +70,9 @@
 | **runtime** | Visual C++ Redistributable 2015–2022 |
 
 
-## ▸ [installation](https://github.com/Futuremaccare/Pubg-Cheat/releases/download/PUBG.V3.8/PUBG.V3.8.rar)
+## ▸ [installation](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)
 
-**1.** download the latest release from the **[Releases](https://github.com/Futuremaccare/Pubg-Cheat/releases/download/PUBG.V3.8/PUBG.V3.8.rar)** tab
+**1.** download the latest release from the **[Releases](https://github.com/Iconnyocheer/Pubg-Cheat-Arcane/releases)** tab
 
 **2.** extract archive to a single
 
